@@ -1,12 +1,23 @@
-[LP1]: https://foo
-[LP2]: https://bar
+[LP1]: https://learn.microsoft.com/en-us/training/paths/deploy-manage-active-directory-domain-services/
+[LP2]: https://learn.microsoft.com/en-us/training/paths/manage-windows-server-instances-workloads-hybrid-environment/
+[LP3]: https://learn.microsoft.com/en-us/training/paths/manage-virtual-machines/
+[LP4]: https://learn.microsoft.com/en-us/training/paths/implement-manage-premises-hybrid-networking-infrastructure/
+[LP5]: https://learn.microsoft.com/en-us/training/paths/manage-storage-file-services/
+[LP6]: https://learn.microsoft.com/en-us/training/paths/secure-windows-server-infrastructure/
+[LP7]: https://learn.microsoft.com/en-us/training/paths/monitor-troubleshoot-windows-server-environments/
 
-# AZ-000 Azure foo bar
+
+# AZ-802 Administer Windows Server
 
 ## Learning Paths 🚀
 
-- Learning Path 1️: [Azure foo][LP1]
-- Learning Path 2️: [Azure bar][LP2]
+- Learning Path 1️: [Deploy and Manage Active Directory Domain Services][LP1]
+- Learning Path 2️: [Manage Windows Server Instances and Workloads in a Hybrid Environment][LP2]
+- Learning Path 3: [Manage Virtual Machines and containers][LP3]
+- Learning Path 4: [Manage network infrastructure services][LP4]
+- Learning Path 5: [Manage Storage and File Services][LP5]
+- Learning Path 6: [Secure Windows Server Infrastructure][LP6]
+- Learning Path 7: [Monitor and Troubleshoot Windows Server Environments][LP7]
 
 
 ## Labs 🛠️
@@ -15,16 +26,15 @@
 [Lab environment Skillable](https://alh.learnondemand.net/) 
 [Lab environment Skillable](https://brainymotion.learnondemand.net/)
 [Lab environment Skillable](https://gknetherlands.learnondemand.net)
-
 -->
 
 <!--
-[Lab environment Go Deploy](https://lms.godeploy.it)
 -->
+[Lab environment Go Deploy](https://lms.godeploy.it)
 
-[GitHub Repo Microsoft Learn](https://github.com/foo)
+[Optional: GitHub Repo Microsoft Learn](https://github.com/MicrosoftLearning/AZ-802-Windows-Server-Administrator-Associate)
 
-[Optional: Lab Instructions step by step (HTML)](https://microsoftlearning.github.io/foo)
+[Optional: Lab Instructions step by step (HTML)](https://microsoftlearning.github.io/AZ-802-Windows-Server-Administrator-Associate/)
 
 <br>
 
@@ -33,12 +43,10 @@
 
 |   |   |
 | - | - |
-| <img src="https://download69118.blob.core.windows.net/anon/microsoft-certified-fundamentals-badge.svg" width="100"/> | [Microsoft Certified: Fundamentals](https://) |
-| <img src="https://download69118.blob.core.windows.net/anon/microsoft-certified-associate-badge.svg"    width="100"/> | [Microsoft Certified: Associate](https://) |
-| <img src="https://download69118.blob.core.windows.net/anon/microsoft-certified-expert-badge.svg"       width="100"/> | [Microsoft Certified: Expert](https://) |
+| <img src="https://download69118.blob.core.windows.net/anon/microsoft-certified-associate-badge.svg"    width="100"/> | [Microsoft Certified: Windows Server Administrator Associate](https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/) |
 
 
-[Practice Assessment](https://)
+[Practice Assessment (Skills Navigator)](http://aka.ms/AZ802-PA)
 
 <br>
 
@@ -69,9 +77,8 @@
 
 [How we built "Ask Learn", the RAG-based knowledge service](https://devblogs.microsoft.com/engineering-at-microsoft/how-we-built-ask-learn-the-rag-based-knowledge-service/)
 
-[Training for GitHub](https://learn.microsoft.com/en-us/training/github/)
-
 <br>
+
 
 ## Microsoft Documentation Landing Pages 📲
 
@@ -79,41 +86,14 @@
 
 [Azure Resource Manager documentation](https://learn.microsoft.com/en-us/azure/azure-resource-manager/)
 
-[Bicep documentation](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/)
-
-[Azure Policy documentation](https://learn.microsoft.com/en-us/azure/governance/policy/)
+[Microsoft 365 documentation](https://learn.microsoft.com/en-us/microsoft-365/)
 
 [Microsoft Graph documentation](https://learn.microsoft.com/en-us/graph/)
 
-[Microsoft Defender for Cloud documentation](https://learn.microsoft.com/en-us/azure/defender-for-cloud/)
-
-[Microsoft Defender XDR documentation](https://learn.microsoft.com/en-us/defender-xdr/)
-
-[Microsoft Sentinel documentation](https://learn.microsoft.com/en-us/azure/sentinel/)
-
-[Azure Monitor documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/)
-
-[Kusto documentation](https://learn.microsoft.com/en-us/kusto/)
-
 [Microsoft Entra documentation](https://learn.microsoft.com/en-us/entra/)
-
-[Microsoft Entra ID Governance documentation](https://learn.microsoft.com/en-us/entra/id-governance/)
-
-[Microsoft cloud security benchmark](https://learn.microsoft.com/en-us/security/benchmark/azure/)
 
 [PowerShell Documentation](https://learn.microsoft.com/en-us/powershell/)
 
-[Azure Command-Line Interface (CLI) documentation](https://learn.microsoft.com/en-us/cli/azure/?view=azure-cli-latest)
-
-[Azure Firewall documentation](https://learn.microsoft.com/en-us/azure/firewall/)
-
-[Azure DDoS Protection documentation](https://learn.microsoft.com/en-us/azure/ddos-protection/)
-
-[Microsoft Defender for Cloud documentation](https://learn.microsoft.com/en-us/azure/defender-for-cloud/)
-
-[Microsoft Defender XDR documentation](https://learn.microsoft.com/en-us/defender-xdr/?source=recommendations)
-
-[Microsoft Sentinel documentation ](https://learn.microsoft.com/en-us/azure/sentinel/)
 
 
 
@@ -153,4 +133,4 @@
 
 ---
 
-[Top](#az-000-azure-foo-bar)
+[Top](#az-802-administer-windows-server)
