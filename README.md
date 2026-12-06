@@ -82,6 +82,10 @@
 
 ## Microsoft Documentation Landing Pages 📲
 
+[Windows Server documentation](https://learn.microsoft.com/en-us/windows-server/)
+
+[Identity and Access documentation](https://learn.microsoft.com/en-us/windows-server/identity/identity-and-access)
+
 [Azure documentation](https://learn.microsoft.com/en-us/azure/)
 
 [Azure Resource Manager documentation](https://learn.microsoft.com/en-us/azure/azure-resource-manager/)
@@ -92,14 +96,16 @@
 
 [Microsoft Entra documentation](https://learn.microsoft.com/en-us/entra/)
 
-[PowerShell Documentation](https://learn.microsoft.com/en-us/powershell/)
+[PowerShell documentation](https://learn.microsoft.com/en-us/powershell/)
 
+[Azure Arc documentation](https://learn.microsoft.com/en-us/azure/azure-arc/)
 
 
 
 ## Useful Links 🤿
 
 <br>
+
 
 ## Your Trainer
 #### Thomas Jäkel
