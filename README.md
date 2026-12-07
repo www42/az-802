@@ -9,6 +9,15 @@
 
 # AZ-802 Administer Windows Server
 
+## Seminar 07. - 11.12.2026
+
+[Get the presentation](pdf)
+
+<br>
+
+<br>
+
+
 ## Learning Paths 🚀
 
 - Learning Path 1️: [Deploy and Manage Active Directory Domain Services][LP1]
