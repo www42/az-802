@@ -11,7 +11,7 @@
 
 ## Seminar 07. - 11. Dezember 2026 Garching und Online
 
-[Get the presentation](pdf)
+➡️ [Get the presentation](pdf) ⬅️
 
 <br>
 
