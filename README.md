@@ -9,7 +9,7 @@
 
 # AZ-802 Administer Windows Server
 
-## Seminar 07. - 11.12.2026
+## Seminar 07. - 11. Dezember 2026 Garching und Online
 
 [Get the presentation](pdf)
 
@@ -28,6 +28,7 @@
 - Learning Path 6: [Secure Windows Server Infrastructure][LP6]
 - Learning Path 7: [Monitor and Troubleshoot Windows Server Environments][LP7]
 
+<br>
 
 ## Labs 🛠️
 
