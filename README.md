@@ -13,6 +13,8 @@
 
 ➡️ [Get the presentation](pdf) ⬅️
 
+[Getting Started with PowerShell 3.0 Jump Start - YouTube](https://www.youtube.com/playlist?list=PLyJiOytEPs4etH7Ujq7PU7jlOlHL-9RmV)
+
 <br>
 
 <br>
