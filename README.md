@@ -15,6 +15,8 @@
 
 [Getting Started with PowerShell 3.0 Jump Start - YouTube](https://www.youtube.com/playlist?list=PLyJiOytEPs4etH7Ujq7PU7jlOlHL-9RmV)
 
+[The Illustrated Children’s Guide to Kubernetes](https://www.cncf.io/Books/the-illustrated-childrens-guide-to-kubernetes/)
+
 <br>
 
 <br>
