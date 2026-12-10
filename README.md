@@ -17,6 +17,10 @@
 
 [The Illustrated Children’s Guide to Kubernetes](https://www.cncf.io/Books/the-illustrated-childrens-guide-to-kubernetes/)
 
+[Post-Quanten-Kryptografie: NSA und BSI drängen zum Umstieg | heise online](https://www.heise.de/news/NSA-warnt-vor-KI-Entdeckungen-Militaer-soll-sofort-auf-Post-Quanten-umsteigen-11547147.html)
+
+[Protected Users Security Group](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-R2-and-2012/dn466518%28v=ws.11%29?redirectedfrom=MSDN)
+
 <br>
 
 <br>
