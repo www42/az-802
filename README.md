@@ -19,6 +19,8 @@
 
 [Post-Quanten-Kryptografie: NSA und BSI drängen zum Umstieg | heise online](https://www.heise.de/news/NSA-warnt-vor-KI-Entdeckungen-Militaer-soll-sofort-auf-Post-Quanten-umsteigen-11547147.html)
 
+[Windows LAPS architecture](https://learn.microsoft.com/en-us/windows-server/identity/laps/laps-concepts-overview)
+
 [Protected Users Security Group](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-R2-and-2012/dn466518%28v=ws.11%29?redirectedfrom=MSDN)
 
 <br>
